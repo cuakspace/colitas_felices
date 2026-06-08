@@ -1,0 +1,15 @@
+#btnTop {background-color: rgb(218, 65, 129); 
+    border-color: blueviolet; 
+    animation-name: coloraleatorio;
+     animation-duration: 2s; 
+     animation-iteration-count: infinite;
+      animation-timing-function: steps(1);}
+
+@keyframes coloraleatorio {
+  0% {
+    color: black ;
+  }
+  50% {
+    color: blue ;
+  }
+}
